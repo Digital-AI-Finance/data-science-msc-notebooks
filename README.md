@@ -21,6 +21,7 @@ Mirror of the private course repository; edits belong there.
 | 13 | [`lesson13_pca_treasury_curve_short.ipynb`](https://colab.research.google.com/github/Digital-AI-Finance/data-science-msc-notebooks/blob/main/lesson13_pca_treasury_curve_short.ipynb): Principal components of the Treasury curve, the same regimes at k = 2 from two scores as from eleven yields |
 | 14 | [`lesson14_choosing_methods.ipynb`](https://colab.research.google.com/github/Digital-AI-Finance/data-science-msc-notebooks/blob/main/lesson14_choosing_methods.ipynb): Choosing a method and deciding with its output |
 | 14 | [`lesson14_choosing_methods_short.ipynb`](https://colab.research.google.com/github/Digital-AI-Finance/data-science-msc-notebooks/blob/main/lesson14_choosing_methods_short.ipynb): The move into bonds, the fund stays invested in September 2026 at p = 0.099 below t = 0.2 |
+| 15 | [`lesson15_language_models_short.ipynb`](https://colab.research.google.com/github/Digital-AI-Finance/data-science-msc-notebooks/blob/main/lesson15_language_models_short.ipynb): GPT-2 small after "When interest rates rise, bond prices", the greedy choice " fall" at 19.6 per cent |
 
 Treasury yields and recession dates: Federal Reserve Board H.15 and NBER via FRED, Federal Reserve
 Bank of St. Louis. Policy rates and consumer prices: BIS Data Portal. Snapshot 30 September 2026.
